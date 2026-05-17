@@ -1,0 +1,1822 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KAFOLAT - Professional Gilam Yuvish Xizmati</title>
+    
+    <!-- Google Fonts (Poppins va Montserrat) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* -------------------------------------------------------------------------- */
+        /* 1. ASOSIY SOZLAMALAR                                                       */
+        /* -------------------------------------------------------------------------- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --brand-dark: #0A2540;
+            --brand-blue: #1A56DB;
+            --brand-blue-hover: #1545b0;
+            --brand-teal: #0D9488;
+            --brand-teal-light: #2DD4BF;
+            --brand-accent: #F59E0B;
+            --text-slate-800: #1e293b;
+            --text-slate-600: #475569;
+            --text-slate-500: #64748b;
+            --bg-slate-50: #f8fafc;
+            --border-color: #f1f5f9;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--bg-slate-50);
+            color: var(--text-slate-800);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: all 0.25s ease;
+        }
+
+        button {
+            border: none;
+            background: none;
+            cursor: pointer;
+            font-family: inherit;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1240px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        /* -------------------------------------------------------------------------- */
+        /* 2. TOP INFO BAR                                                            */
+        /* -------------------------------------------------------------------------- */
+        .top-bar {
+            background-color: var(--brand-dark);
+            color: #ffffff;
+            font-size: 0.85rem;
+            padding: 0.6rem 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .top-bar-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .top-info {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .top-info span, .top-info a {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .top-info svg {
+            width: 16px;
+            height: 16px;
+            fill: var(--brand-teal-light);
+        }
+
+        .separator {
+            color: rgba(255, 255, 255, 0.2);
+        }
+
+        .phone-link:hover {
+            color: var(--brand-teal-light);
+        }
+
+        .work-hours {
+            color: #cbd5e1;
+        }
+
+        /* -------------------------------------------------------------------------- */
+        /* 3. HEADER & MENU                                                           */
+        /* -------------------------------------------------------------------------- */
+        .main-header {
+            background-color: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(8px);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 80px;
+        }
+
+        /* Logo */
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .logo-icon {
+            background: linear-gradient(135deg, var(--brand-blue), var(--brand-teal));
+            color: #ffffff;
+            width: 44px;
+            height: 44px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 10px rgba(26, 86, 219, 0.2);
+        }
+
+        .logo-icon svg {
+            width: 24px;
+            height: 24px;
+            fill: #ffffff;
+        }
+
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .logo-title {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 800;
+            font-size: 1.4rem;
+            color: var(--brand-dark);
+            letter-spacing: 1px;
+            line-height: 1;
+        }
+
+        .logo-subtitle {
+            font-size: 0.65rem;
+            text-transform: uppercase;
+            color: var(--brand-teal);
+            font-weight: 700;
+            letter-spacing: 2px;
+            margin-top: 2px;
+        }
+
+        /* Desktop Menu */
+        .nav-menu {
+            display: flex;
+            gap: 2rem;
+        }
+
+        .nav-menu a {
+            font-weight: 500;
+            color: var(--text-slate-600);
+        }
+
+        .nav-menu a:hover {
+            color: var(--brand-blue);
+        }
+
+        /* Tugmalar */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            font-weight: 600;
+            border-radius: 50px;
+            padding: 0.75rem 1.5rem;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+        }
+
+        .btn svg {
+            width: 18px;
+            height: 18px;
+            fill: currentColor;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--brand-teal), var(--brand-blue));
+            color: #ffffff;
+            box-shadow: 0 4px 12px rgba(13, 148, 136, 0.2);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(13, 148, 136, 0.3);
+        }
+
+        .btn-large {
+            padding: 1.1rem 2.2rem;
+            font-size: 1rem;
+            border-radius: 16px;
+            font-weight: 700;
+        }
+
+        .btn-blue {
+            background-color: var(--brand-blue);
+            color: #ffffff;
+            box-shadow: 0 6px 15px rgba(26, 86, 219, 0.2);
+        }
+
+        .btn-blue:hover {
+            background-color: var(--brand-blue-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(26, 86, 219, 0.3);
+        }
+
+        .btn-outline {
+            background-color: #ffffff;
+            border: 2px solid #e2e8f0;
+            color: var(--text-slate-600);
+        }
+
+        .btn-outline:hover {
+            border-color: var(--brand-teal);
+            color: var(--brand-teal);
+            background-color: rgba(13, 148, 136, 0.02);
+        }
+
+        /* Mobile Toggle */
+        .mobile-toggle-btn {
+            display: none;
+            font-size: 1.5rem;
+            color: var(--text-slate-600);
+        }
+
+        .mobile-toggle-btn svg {
+            width: 24px;
+            height: 24px;
+            fill: currentColor;
+        }
+
+        .mobile-menu-dropdown {
+            display: none;
+            background-color: #ffffff;
+            border-bottom: 1px solid var(--border-color);
+            padding: 1.5rem;
+        }
+
+        .mobile-menu-dropdown a {
+            display: block;
+            padding: 0.75rem 0;
+            font-weight: 500;
+            color: var(--text-slate-600);
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .mobile-menu-btn {
+            margin-top: 1rem;
+            width: 100%;
+        }
+
+        /* -------------------------------------------------------------------------- */
+        /* 4. HERO SECTION                                                            */
+        /* -------------------------------------------------------------------------- */
+        .hero-section {
+            position: relative;
+            padding: 4rem 0 6rem 0;
+            background: radial-gradient(circle at top right, rgba(45, 212, 191, 0.05), transparent 40%),
+                        radial-gradient(circle at bottom left, rgba(26, 86, 219, 0.03), transparent 40%);
+            background-color: #ffffff;
+        }
+
+        .hero-container {
+            display: grid;
+            grid-template-cols: 1.2fr 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .hero-content {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .badge {
+            align-self: flex-start;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background-color: rgba(13, 148, 136, 0.1);
+            color: var(--brand-teal);
+            font-weight: 600;
+            padding: 0.5rem 1rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+        }
+
+        .badge svg {
+            width: 16px;
+            height: 16px;
+            fill: currentColor;
+        }
+
+        .hero-title {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 800;
+            font-size: 3.5rem;
+            color: var(--brand-dark);
+            line-height: 1.15;
+        }
+
+        .gradient-text {
+            background: linear-gradient(135deg, var(--brand-blue), var(--brand-teal));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero-desc {
+            color: var(--text-slate-600);
+            font-size: 1.1rem;
+            max-width: 580px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            margin-top: 0.5rem;
+        }
+
+        /* Statistika */
+        .hero-stats {
+            display: grid;
+            grid-template-cols: repeat(3, 1fr);
+            gap: 1.5rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid #e2e8f0;
+            max-width: 450px;
+        }
+
+        .stat-item {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .stat-num {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 800;
+            font-size: 1.8rem;
+            color: var(--brand-dark);
+        }
+
+        .stat-label {
+            font-size: 0.75rem;
+            color: var(--text-slate-500);
+        }
+
+        /* O'ng panel (Rasm) */
+        .hero-image-container {
+            position: relative;
+        }
+
+        .hero-card {
+            background-color: #ffffff;
+            padding: 1rem;
+            border-radius: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            border: 1px solid #f1f5f9;
+        }
+
+        .hero-img {
+            border-radius: 20px;
+            width: 100%;
+            height: 380px;
+            object-fit: cover;
+        }
+
+        .hero-card-floating {
+            position: absolute;
+            bottom: -1.5rem;
+            left: 1.5rem;
+            right: 1.5rem;
+            background-color: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(8px);
+            padding: 1rem 1.5rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            border: 1px solid rgba(255, 255, 255, 0.5);
+        }
+
+        .floating-icon {
+            background-color: var(--brand-teal);
+            color: #ffffff;
+            width: 48px;
+            height: 48px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .floating-icon svg {
+            width: 24px;
+            height: 24px;
+            fill: #ffffff;
+        }
+
+        .floating-title {
+            font-weight: 700;
+            font-size: 0.9rem;
+            color: var(--brand-dark);
+        }
+
+        .floating-desc {
+            font-size: 0.75rem;
+            color: var(--text-slate-500);
+        }
+
+        /* -------------------------------------------------------------------------- */
+        /* 5. SERVICES & USTUNLIKLAR                                                  */
+        /* -------------------------------------------------------------------------- */
+        .services-section {
+            padding: 6rem 0;
+        }
+
+        .section-title-box {
+            text-align: center;
+            max-width: 650px;
+            margin: 0 auto 4rem auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .section-badge {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            color: var(--brand-teal);
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+
+        .section-title {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 800;
+            font-size: 2.2rem;
+            color: var(--brand-dark);
+        }
+
+        .section-desc {
+            color: var(--text-slate-500);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-cols: repeat(4, 1fr);
+            gap: 1.5rem;
+        }
+
+        .service-card {
+            background-color: #ffffff;
+            padding: 2.5rem 2rem;
+            border-radius: 20px;
+            border: 1px solid #f1f5f9;
+            transition: all 0.3s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(13, 148, 136, 0.06);
+            border-color: rgba(13, 148, 136, 0.2);
+        }
+
+        .service-icon-box {
+            width: 52px;
+            height: 52px;
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .service-icon-box svg {
+            width: 26px;
+            height: 26px;
+            fill: currentColor;
+        }
+
+        .bg-blue {
+            background-color: rgba(26, 86, 219, 0.1);
+            color: var(--brand-blue);
+        }
+
+        .bg-teal {
+            background-color: rgba(13, 148, 136, 0.1);
+            color: var(--brand-teal);
+        }
+
+        .service-card-title {
+            font-weight: 700;
+            font-size: 1.15rem;
+            color: var(--brand-dark);
+            margin-top: 1.5rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .service-card-desc {
+            font-size: 0.85rem;
+            color: var(--text-slate-500);
+            line-height: 1.6;
+        }
+
+        /* -------------------------------------------------------------------------- */
+        /* 6. PROCESS SECTION (JARAYON)                                               */
+        /* -------------------------------------------------------------------------- */
+        .process-section {
+            background-color: #ffffff;
+            padding: 6rem 0;
+        }
+
+        .badge-blue {
+            color: var(--brand-blue);
+        }
+
+        .process-grid {
+            display: grid;
+            grid-template-cols: repeat(4, 1fr);
+            gap: 2rem;
+        }
+
+        .process-card {
+            background-color: var(--bg-slate-50);
+            border-radius: 24px;
+            padding: 2.5rem 2rem;
+            position: relative;
+            text-align: center;
+            border: 1px solid #f1f5f9;
+        }
+
+        .step-number {
+            position: absolute;
+            top: -1.2rem;
+            left: 50%;
+            transform: translateX(-50%);
+            background: linear-gradient(135deg, var(--brand-blue), var(--brand-teal));
+            color: #ffffff;
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            box-shadow: 0 4px 10px rgba(26, 86, 219, 0.2);
+        }
+
+        .process-icon {
+            color: var(--brand-teal);
+            margin: 1rem 0 1.5rem 0;
+            display: flex;
+            justify-content: center;
+        }
+
+        .process-icon svg {
+            width: 44px;
+            height: 44px;
+            fill: currentColor;
+        }
+
+        .process-card-title {
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: var(--brand-dark);
+            margin-bottom: 0.5rem;
+        }
+
+        .process-card-desc {
+            font-size: 0.85rem;
+            color: var(--text-slate-500);
+        }
+
+        /* -------------------------------------------------------------------------- */
+        /* 7. CALCULATOR SECTION                                                      */
+        /* -------------------------------------------------------------------------- */
+        .calculator-section {
+            padding: 6rem 0;
+        }
+
+        .calc-box {
+            background-color: #ffffff;
+            border-radius: 30px;
+            padding: 3rem;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.03);
+            border: 1px solid #f1f5f9;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .calc-header {
+            text-align: center;
+            margin-bottom: 2.5rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .calc-title {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 800;
+            font-size: 1.8rem;
+            color: var(--brand-dark);
+        }
+
+        .calc-subtitle {
+            font-size: 0.9rem;
+            color: var(--text-slate-500);
+        }
+
+        .calc-body {
+            display: grid;
+            grid-template-cols: 1.1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .calc-inputs {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .input-group {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .input-group label {
+            font-weight: 600;
+            font-size: 0.9rem;
+            color: var(--text-slate-600);
+        }
+
+        .input-wrapper {
+            position: relative;
+            display: flex;
+            align-items: center;
+        }
+
+        .input-icon {
+            position: absolute;
+            left: 1.25rem;
+            display: flex;
+            align-items: center;
+        }
+
+        .input-icon svg {
+            width: 18px;
+            height: 18px;
+            fill: var(--text-slate-500);
+        }
+
+        .input-wrapper input {
+            width: 100%;
+            padding: 0.9rem 1rem 0.9rem 3rem;
+            background-color: var(--bg-slate-50);
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            font-size: 1rem;
+            outline: none;
+            transition: all 0.2s ease;
+        }
+
+        .input-wrapper input:focus {
+            border-color: var(--brand-teal);
+            background-color: #ffffff;
+            box-shadow: 0 0 0 4px rgba(13, 148, 136, 0.1);
+        }
+
+        /* Natija paneli */
+        .calc-result {
+            background: linear-gradient(135deg, var(--brand-dark), #0E3A60);
+            border-radius: 20px;
+            padding: 2rem;
+            color: #ffffff;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            min-height: 220px;
+        }
+
+        .result-label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            font-weight: 700;
+            color: var(--brand-teal-light);
+            letter-spacing: 1px;
+        }
+
+        .result-value {
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-top: 0.25rem;
+        }
+
+        .result-separator {
+            height: 1px;
+            background-color: rgba(255, 255, 255, 0.1);
+            margin: 1.5rem 0;
+        }
+
+        .result-price {
+            font-size: 2.2rem;
+            font-weight: 800;
+            color: var(--brand-teal-light);
+        }
+
+        .result-notice {
+            font-size: 0.65rem;
+            color: #94a3b8;
+            margin-top: 0.25rem;
+            display: block;
+        }
+
+        /* -------------------------------------------------------------------------- */
+        /* 8. TESTIMONIALS                                                            */
+        /* -------------------------------------------------------------------------- */
+        .testimonials-section {
+            background-color: #ffffff;
+            padding: 6rem 0;
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-cols: repeat(3, 1fr);
+            gap: 1.5rem;
+        }
+
+        .testimonial-card {
+            background-color: var(--bg-slate-50);
+            border-radius: 20px;
+            padding: 2.5rem 2rem;
+            border: 1px solid #f1f5f9;
+        }
+
+        .rating {
+            color: #f59e0b;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+            display: flex;
+            gap: 2px;
+        }
+
+        .rating svg {
+            width: 14px;
+            height: 14px;
+            fill: currentColor;
+        }
+
+        .testimonial-text {
+            font-style: italic;
+            color: var(--text-slate-600);
+            font-size: 0.9rem;
+            margin-bottom: 1.5rem;
+            line-height: 1.7;
+        }
+
+        .user-info {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .user-avatar {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            color: #ffffff;
+        }
+
+        .user-name {
+            font-weight: 700;
+            font-size: 0.9rem;
+            color: var(--brand-dark);
+        }
+
+        .user-loc {
+            font-size: 0.75rem;
+            color: var(--text-slate-500);
+            display: block;
+        }
+
+        /* -------------------------------------------------------------------------- */
+        /* 9. CONTACT & MAP SECTION                                                   */
+        /* -------------------------------------------------------------------------- */
+        .contact-section {
+            padding: 6rem 0;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-cols: 1fr 1.3fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .contact-main-title {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 800;
+            font-size: 2.2rem;
+            color: var(--brand-dark);
+        }
+
+        .contact-cards-stack {
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+        }
+
+        .contact-card {
+            background-color: #ffffff;
+            border-radius: 18px;
+            padding: 1.5rem;
+            display: flex;
+            gap: 1.25rem;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.02);
+            border: 1px solid #f1f5f9;
+        }
+
+        .contact-icon {
+            width: 48px;
+            height: 48px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .contact-icon svg {
+            width: 22px;
+            height: 22px;
+            fill: currentColor;
+        }
+
+        .contact-details {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .contact-label {
+            font-weight: 700;
+            font-size: 0.9rem;
+            color: var(--brand-dark);
+        }
+
+        .contact-val {
+            font-size: 0.85rem;
+            color: var(--text-slate-500);
+            margin-top: 0.25rem;
+        }
+
+        .contact-phone-link {
+            font-weight: 800;
+            color: var(--brand-blue);
+            font-size: 1.1rem;
+            margin-top: 0.25rem;
+        }
+
+        .contact-phone-link:hover {
+            text-decoration: underline;
+        }
+
+        .contact-sub {
+            font-size: 0.7rem;
+            color: var(--text-slate-500);
+        }
+
+        .contact-telegram-link {
+            font-weight: 600;
+            color: var(--brand-teal);
+            font-size: 0.9rem;
+            margin-top: 0.25rem;
+        }
+
+        .contact-telegram-link:hover {
+            text-decoration: underline;
+        }
+
+        /* Xarita simulyatsiyasi */
+        .contact-map {
+            height: 400px;
+            background-color: #ffffff;
+            border-radius: 24px;
+            padding: 1rem;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+            border: 1px solid #f1f5f9;
+            overflow: hidden;
+        }
+
+        .map-container {
+            width: 100%;
+            height: 100%;
+            background-color: var(--bg-slate-50);
+            border-radius: 16px;
+            overflow: hidden;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+            text-align: center;
+        }
+
+        .map-grid-overlay {
+            position: absolute;
+            inset: 0;
+            opacity: 0.4;
+            background-image: radial-gradient(#cbd5e1 1px, transparent 1px);
+            background-size: 16px 16px;
+        }
+
+        .map-marker-box {
+            position: relative;
+            z-index: 5;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .map-marker {
+            background-color: var(--brand-teal);
+            color: #ffffff;
+            width: 58px;
+            height: 58px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 5px 15px rgba(13, 148, 136, 0.3);
+        }
+
+        .map-marker svg {
+            width: 28px;
+            height: 28px;
+            fill: #ffffff;
+        }
+
+        .map-title {
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: var(--brand-dark);
+        }
+
+        .map-desc {
+            font-size: 0.85rem;
+            color: var(--text-slate-500);
+            max-width: 320px;
+        }
+
+        .map-btn {
+            margin-top: 0.5rem;
+        }
+
+        /* -------------------------------------------------------------------------- */
+        /* 10. FOOTER                                                                 */
+        /* -------------------------------------------------------------------------- */
+        .main-footer {
+            background-color: var(--brand-dark);
+            color: #ffffff;
+            padding: 4rem 0 2rem 0;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-cols: 1fr 1fr 1fr;
+            gap: 3rem;
+            padding-bottom: 3rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .footer-col {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .footer-logo {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .footer-logo-icon {
+            background-color: var(--brand-teal);
+            color: #ffffff;
+            width: 38px;
+            height: 38px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .footer-logo-icon svg {
+            width: 20px;
+            height: 20px;
+            fill: #ffffff;
+        }
+
+        .footer-logo-title {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 800;
+            font-size: 1.25rem;
+            letter-spacing: 1px;
+        }
+
+        .footer-desc {
+            font-size: 0.85rem;
+            color: #94a3b8;
+        }
+
+        .footer-title {
+            font-weight: 700;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            color: var(--brand-teal-light);
+            letter-spacing: 1px;
+        }
+
+        .footer-links {
+            list-style: none;
+            display: grid;
+            grid-template-cols: 1fr;
+            gap: 0.5rem;
+            font-size: 0.85rem;
+            color: #94a3b8;
+        }
+
+        .footer-links a:hover {
+            color: #ffffff;
+        }
+
+        .footer-phone {
+            font-weight: 800;
+            font-size: 1.3rem;
+            color: #ffffff;
+        }
+
+        .footer-phone:hover {
+            color: var(--brand-teal-light);
+        }
+
+        .footer-bottom {
+            padding-top: 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+            font-size: 0.75rem;
+            color: #64748b;
+        }
+
+        /* -------------------------------------------------------------------------- */
+        /* 11. GLOWING BUTTONS & RESPONSIVENESS                                       */
+        /* -------------------------------------------------------------------------- */
+        .sticky-telegram-btn {
+            position: fixed;
+            bottom: 1.5rem;
+            right: 1.5rem;
+            z-index: 100;
+            background: linear-gradient(135deg, #229ED9, #0088cc);
+            color: #ffffff;
+            width: 54px;
+            height: 54px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 15px rgba(0, 136, 204, 0.4);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            animation: pulseGlow 2.5s infinite;
+        }
+
+        .sticky-telegram-btn svg {
+            width: 26px;
+            height: 26px;
+            fill: #ffffff;
+        }
+
+        .sticky-telegram-btn:hover {
+            transform: scale(1.1) rotate(5deg);
+        }
+
+        @keyframes pulseGlow {
+            0%, 100% {
+                box-shadow: 0 0 0 0 rgba(0, 136, 204, 0.6);
+            }
+            50% {
+                box-shadow: 0 0 20px 10px rgba(0, 136, 204, 0);
+            }
+        }
+
+        .animate-bounce {
+            animation: bounce-anim 2s infinite;
+        }
+
+        @keyframes bounce-anim {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-8px);
+            }
+        }
+
+        /* -------------------------------------------------------------------------- */
+        /* 12. RESPONSIVE DESIGN BREAKPOINTS                                          */
+        /* -------------------------------------------------------------------------- */
+        @media (max-width: 1024px) {
+            .hero-container {
+                grid-template-cols: 1fr;
+                gap: 4rem;
+                text-align: center;
+            }
+            
+            .hero-content {
+                align-items: center;
+            }
+            
+            .hero-title {
+                font-size: 2.8rem;
+            }
+            
+            .hero-buttons {
+                justify-content: center;
+            }
+            
+            .hero-stats {
+                margin: 0 auto;
+            }
+            
+            .services-grid {
+                grid-template-cols: repeat(2, 1fr);
+            }
+            
+            .process-grid {
+                grid-template-cols: repeat(2, 1fr);
+                gap: 3rem 1.5rem;
+            }
+            
+            .calc-body {
+                grid-template-cols: 1fr;
+                gap: 2rem;
+            }
+            
+            .contact-grid {
+                grid-template-cols: 1fr;
+                gap: 3rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .top-bar-content {
+                justify-content: center;
+                text-align: center;
+            }
+            
+            .separator {
+                display: none;
+            }
+            
+            .top-info {
+                flex-direction: column;
+                gap: 0.25rem;
+            }
+            
+            .nav-menu, .header-action {
+                display: none;
+            }
+            
+            .mobile-toggle-btn {
+                display: block;
+                color: var(--text-slate-800);
+            }
+            
+            .testimonials-grid {
+                grid-template-cols: 1fr;
+            }
+            
+            .footer-grid {
+                grid-template-cols: 1fr;
+                gap: 2rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-title {
+                font-size: 2.2rem;
+            }
+            
+            .hero-buttons {
+                flex-direction: column;
+                width: 100%;
+            }
+            
+            .btn-large {
+                width: 100%;
+            }
+            
+            .services-grid {
+                grid-template-cols: 1fr;
+            }
+            
+            .process-grid {
+                grid-template-cols: 1fr;
+                gap: 3rem 0;
+            }
+            
+            .calc-box {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Info Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-content">
+            <div class="top-info">
+                <span>
+                    <!-- Location SVG Icon -->
+                    <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    Samarqand viloyati, Kattaqo'rg'on shahar, A.Navoiy ko'chasi, 303-uy
+                </span>
+                <span class="separator">|</span>
+                <a href="tel:+998942356664" class="phone-link">
+                    <!-- Phone SVG Icon -->
+                    <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                    +998 (94) 235-66-64
+                </a>
+            </div>
+            <div class="work-hours">
+                <span>Ish vaqti: 08:00 - 20:00 (Dam olishsiz)</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header (Navigatsiya paneli) -->
+    <header class="main-header">
+        <div class="container header-container">
+            <!-- Logo -->
+            <a href="#" class="logo">
+                <div class="logo-icon">
+                    <!-- Soap SVG Icon -->
+                    <svg viewBox="0 0 24 24"><path d="M19.36 2.72L20.78 4.14L15.06 9.86L13.64 8.44L19.36 2.72M5.5 8H8.5V11H5.5V8M15.5 14H18.5V17H15.5V14M5.5 14H8.5V17H5.5V14M10.5 8H13.5V11H10.5V8M10.5 14H13.5V17H10.5V14M5.5 20H18.5V21H5.5V20Z"/></svg>
+                </div>
+                <div class="logo-text">
+                    <span class="logo-title">KAFOLAT</span>
+                    <span class="logo-subtitle">Gilam Yuvish</span>
+                </div>
+            </a>
+
+            <!-- Desktop Menu -->
+            <nav class="nav-menu">
+                <a href="#services">Xizmatlar</a>
+                <a href="#process">Yuvish jarayoni</a>
+                <a href="#calculator">Narx Hisoblash</a>
+                <a href="#contact">Aloqa</a>
+            </nav>
+
+            <!-- Telegram Button (Header) -->
+            <div class="header-action">
+                <a href="https://t.me/Kafolat_Kattakorgan" target="_blank" class="btn btn-primary">
+                    <!-- Telegram SVG Icon -->
+                    <svg viewBox="0 0 24 24"><path d="M9.78 18.65l.28-4.28 7.68-7.01c.34-.31-.07-.48-.52-.17L7.64 12.03 3.5 10.7c-.9-.28-.92-.9.19-1.34l16.18-6.29c.75-.28 1.4.17 1.15 1.34l-2.75 13.11c-.2 1-.8 1.23-1.61.77l-4.22-3.15-2.03 1.98c-.22.23-.42.42-.85.42z"/></svg>
+                    <span>Telegram Kanalimiz</span>
+                </a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn" class="mobile-toggle-btn" aria-label="Menyuni ochish">
+                <!-- Burger Icon SVG -->
+                <svg viewBox="0 0 24 24"><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/></svg>
+            </button>
+        </div>
+
+        <!-- Mobile Menu (Mobil menyu) -->
+        <div id="mobile-menu" class="mobile-menu-dropdown">
+            <a href="#services">Xizmatlar</a>
+            <a href="#process">Yuvish jarayoni</a>
+            <a href="#calculator">Narx Hisoblash</a>
+            <a href="#contact">Aloqa</a>
+            <a href="https://t.me/Kafolat_Kattakorgan" target="_blank" class="btn btn-primary mobile-menu-btn">
+                <svg viewBox="0 0 24 24"><path d="M9.78 18.65l.28-4.28 7.68-7.01c.34-.31-.07-.48-.52-.17L7.64 12.03 3.5 10.7c-.9-.28-.92-.9.19-1.34l16.18-6.29c.75-.28 1.4.17 1.15 1.34l-2.75 13.11c-.2 1-.8 1.23-1.61.77l-4.22-3.15-2.03 1.98c-.22.23-.42.42-.85.42z"/></svg>
+                <span>Telegram Kanal</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container hero-container">
+            <!-- Chap panel -->
+            <div class="hero-content">
+                <div class="badge">
+                    <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+                    100% Tozalik va Sifat Kafolati!
+                </div>
+                
+                <h1 class="hero-title">
+                    Gilamlaringizga <br>
+                    <span class="gradient-text">Yangi Hayot</span> In'om Etamiz!
+                </h1>
+                
+                <p class="hero-desc">
+                    Kattaqo'rg'ondagi eng zamonaviy va professional gilam yuvish korxonasi. Gilamingizni uyingizdan mutlaqo bepul olib ketamiz va 3 kunda top-toza, xushbo'y qilib yetkazib beramiz!
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="tel:+998942356664" class="btn btn-large btn-blue">
+                        <!-- Phone Volume SVG -->
+                        <svg viewBox="0 0 24 24"><path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56-.35-.12-.74-.03-1.01.24l-1.57 1.57c-2.83-1.44-5.15-3.75-6.59-6.59l1.57-1.57c.27-.27.35-.66.24-1.01-0.35-1.11-.55-2.3-.55-3.53 0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1 0 9.39 7.61 17 17 17 .55 0 1-.45 1-1v-3.5c0-.55-.45-1-1-1zM12 3v10l3-3h6V3h-9z"/></svg>
+                        <span>Hoziroq Buyurtma Berish</span>
+                    </a>
+                    <a href="https://t.me/Kafolat_Kattakorgan" target="_blank" class="btn btn-large btn-outline">
+                        <svg viewBox="0 0 24 24"><path d="M9.78 18.65l.28-4.28 7.68-7.01c.34-.31-.07-.48-.52-.17L7.64 12.03 3.5 10.7c-.9-.28-.92-.9.19-1.34l16.18-6.29c.75-.28 1.4.17 1.15 1.34l-2.75 13.11c-.2 1-.8 1.23-1.61.77l-4.22-3.15-2.03 1.98c-.22.23-.42.42-.85.42z"/></svg>
+                        <span>Telegramga Yozish</span>
+                    </a>
+                </div>
+
+                <!-- Statistika -->
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-num">5,000+</span>
+                        <span class="stat-label">Yuvilgan gilamlar</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num">100%</span>
+                        <span class="stat-label">Ekologik vositalar</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num">3 kun</span>
+                        <span class="stat-label">Tezkor yetkazish</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- O'ng panel (Rasm) -->
+            <div class="hero-image-container">
+                <div class="hero-card">
+                    <img src="https://images.unsplash.com/photo-1558317374-067fb5f30001?auto=format&fit=crop&q=80&w=600" alt="Professional gilam yuvish korxonasi" class="hero-img">
+                    <div class="hero-card-floating">
+                        <div class="floating-icon">
+                            <!-- Delivery Truck SVG -->
+                            <svg viewBox="0 0 24 24"><path d="M20 8h-3V4H3c-1.1 0-2 .9-2 2v11h2c0 1.66 1.34 3 3 3s3-1.34 3-3h6c0 1.66 1.34 3 3 3s3-1.34 3-3h2v-5l-3-4zM6 18.5c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm13.5-9l1.96 2.5H17V9.5h2.5zm-1 9c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"/></svg>
+                        </div>
+                        <div>
+                            <h4 class="floating-title">Olib ketish va Yetkazish</h4>
+                            <p class="floating-desc">Mutlaqo BEPUL va tezkor</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services (Xizmatlar / Ustunliklar) -->
+    <section id="services" class="services-section">
+        <div class="container">
+            <div class="section-title-box">
+                <span class="section-badge">Bizning Ustunliklarimiz</span>
+                <h2 class="section-title">Nima Uchun Aynan Bizni Tanlashadi?</h2>
+                <p class="section-desc">Biz shunchaki yuvmaymiz, gilamlaringizni begona hidlardan va chuqur joylashgan mikroblardan to'liq tozalaymiz.</p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Card 1 -->
+                <div class="service-card">
+                    <div class="service-icon-box bg-blue">
+                        <!-- Magic Wand SVG -->
+                        <svg viewBox="0 0 24 24"><path d="M7.5 5.6L5.6 7.5L3.7 5.6l1.9-1.9 1.9 1.9zm10.9 1.9l1.9-1.9-1.9-1.9-1.9 1.9 1.9 1.9zm-12.8 9l-1.9 1.9 1.9 1.9 1.9-1.9-1.9-1.9zm14.7 1.9l1.9-1.9-1.9-1.9-1.9 1.9 1.9 1.9zM12 2c-.55 0-1 .45-1 1v3c0 .55.45 1 1 1s1-.45 1-1V3c0-.55-.45-1-1-1zm0 15c-.55 0-1 .45-1 1v3c0 .55.45 1 1 1s1-.45 1-1v-3c0-.55-.45-1-1-1zM2 12c0-.55.45-1 1-1h3c0 .55.45 1 1 1s-.45 1-1 1H3c-.55 0-1-.45-1-1zm15 0c0-.55.45-1 1-1h3c.55 0 1 .45 1 1s-.45 1-1 1h-3c-.55 0-1-.45-1-1z"/></svg>
+                    </div>
+                    <h3 class="service-card-title">Turkiya Texnologiyasi</h3>
+                    <p class="service-card-desc">Eng so'nggi rusumdagi avtomatlashtirilgan uskunalar orqali gilam tuzilishiga zarar yetkazmasdan yuvamiz.</p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="service-card">
+                    <div class="service-icon-box bg-teal">
+                        <!-- Heart / Shield SVG -->
+                        <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+                    </div>
+                    <h3 class="service-card-title">Xavfsiz Vositalar</h3>
+                    <p class="service-card-desc">Inson salomatligiga mutlaqo zararsiz, allergik reaksiyalar qo'zg'atmaydigan ekologik shampunlar.</p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="service-card">
+                    <div class="service-icon-box bg-blue">
+                        <!-- Wind / Drying SVG -->
+                        <svg viewBox="0 0 24 24"><path d="M18.8 11.2c-.4-.3-.9-.2-1.2.2-.3.4-.2.9.2 1.2 1 .8 1.2 2 1.2 2.6 0 .8-.6 1.5-1.5 1.5s-1.5-.7-1.5-1.5c0-.6.3-1.4.9-2 .4-.4.4-1 0-1.4s-1-.4-1.4 0c-1.1 1.1-1.5 2.5-1.5 3.4 0 2 1.6 3.5 3.5 3.5s3.5-1.6 3.5-3.5c0-1.3-.7-2.9-1.9-4zm-5-3.3c.4-.3.5-.9.2-1.2-.3-.4-.9-.5-1.2-.2-2.1 1.7-2.8 4-2.8 5.5 0 2.5 2 4.5 4.5 4.5s4.5-2 4.5-4.5c0-1.9-.9-4.2-2.6-5.6-.4-.3-1-.2-1.3.2s-.2 1 .2 1.3c1.2 1 1.7 2.4 1.7 4.1 0 1.4-1.1 2.5-2.5 2.5s-2.5-1.1-2.5-2.5c0-1.3.7-2.8 1.8-4.1zM5 13c0-2.8 2.2-5 5-5 .6 0 1-.4 1-1s-.4-1-1-1c-3.9 0-7 3.1-7 7s3.1 7 7 7c.6 0 1-.4 1-1s-.4-1-1-1c-2.8 0-5-2.2-5-5zm11-1c.6 0 1-.4 1-1s-.4-1-1-1c-1.1 0-2 .9-2 2 0 .6.4 1 1 1s1-.4 1-1zm-6 2c0-.6-.4-1-1-1s-1 .4-1 1 .4 1 1 1 1-.4 1-1z"/></svg>
+                    </div>
+                    <h3 class="service-card-title">Yopiq Quritish Xonasi</h3>
+                    <p class="service-card-desc">Gilamlaringiz chang va quyosh nurlaridan himoyalangan maxsus quritish xonalarida to'liq quritiladi.</p>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="service-card">
+                    <div class="service-icon-box bg-teal">
+                        <!-- Handshake SVG -->
+                        <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 16h-2v-2h2v2zm1.07-7.75l-.9.92C12.45 11.9 12 12.5 12 14h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H7c0-2.76 2.24-5 5-5s5 2.24 5 5c0 1.04-.42 1.99-1.07 2.75z"/></svg>
+                    </div>
+                    <h3 class="service-card-title">Kafolatlangan Sifat</h3>
+                    <p class="service-card-desc">Agar yuvilgan sifat sizga yoqmasa, gilamingizni qaytadan mutlaqo bepul yuvib berishga kafolat beramiz.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section (Ish jarayoni) -->
+    <section id="process" class="process-section">
+        <div class="container">
+            <div class="section-title-box">
+                <span class="section-badge badge-blue">Biz qanday ishlaymiz?</span>
+                <h2 class="section-title">Professional Yuvish Bosqichlari</h2>
+                <p class="section-desc">Sizning gilamingiz ideal darajada toza bo'lib qaytishi uchun quyidagi mukammal jarayonlardan o'tadi:</p>
+            </div>
+
+            <div class="process-grid">
+                <!-- Step 1 -->
+                <div class="process-card">
+                    <div class="step-number">1</div>
+                    <div class="process-icon">
+                        <!-- Truck SVG -->
+                        <svg viewBox="0 0 24 24"><path d="M20 8h-3V4H3c-1.1 0-2 .9-2 2v11h2c0 1.66 1.34 3 3 3s3-1.34 3-3h6c0 1.66 1.34 3 3 3s3-1.34 3-3h2v-5l-3-4z"/></svg>
+                    </div>
+                    <h4 class="process-card-title">Olib Ketish</h4>
+                    <p class="process-card-desc">Bizga qo'ng'iroq qilasiz, biz esa gilamni uyingizdan bepul qabul qilib olamiz.</p>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="process-card">
+                    <div class="step-number">2</div>
+                    <div class="process-icon">
+                        <!-- Shower SVG -->
+                        <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z"/></svg>
+                    </div>
+                    <h4 class="process-card-title">Sifatli Yuvish</h4>
+                    <p class="process-card-desc">Gilamlar changdan qoqilib, so'ngra maxsus apparatda professional shampunlar bilan yuviladi.</p>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="process-card">
+                    <div class="step-number">3</div>
+                    <div class="process-icon">
+                        <!-- Spinner / Centrifuge SVG -->
+                        <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-13h2v6h-2zm0 8h2v2h-2z"/></svg>
+                    </div>
+                    <h4 class="process-card-title">Sintrifugada Quritish</h4>
+                    <p class="process-card-desc">Gilam ortiqcha suvidan ajratilib, so'ngra quritish xonasida to'liq quritiladi.</p>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="process-card">
+                    <div class="step-number">4</div>
+                    <div class="process-icon">
+                        <!-- Gift / Delivery SVG -->
+                        <svg viewBox="0 0 24 24"><path d="M20 6h-2.18c.11-.31.18-.65.18-1 0-1.66-1.34-3-3-3-1.05 0-1.96.54-2.5 1.35l-.5.67-.5-.68C10.96 2.54 10.05 2 9 2 7.34 2 6 3.34 6 5c0 .35.07.69.18 1H4c-1.11 0-1.99.89-1.99 2L2 19c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V8c0-1.11-.89-2-2-2zm-5-2c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zM9 4c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zm11 15H4v-2h16v2zm0-5H4V8h16v6z"/></svg>
+                    </div>
+                    <h4 class="process-card-title">Qadoqlab Topshirish</h4>
+                    <p class="process-card-desc">Tayyor bo'lgan gilamlarni upakovka qilamiz va uyingizgacha olib borib topshiramiz.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Calculator Section (Kalkulyator) -->
+    <section id="calculator" class="calculator-section">
+        <div class="container">
+            <div class="calc-box">
+                <div class="calc-header">
+                    <span class="section-badge">Oson va Tez Hisoblang</span>
+                    <h2 class="calc-title">Narxni Saytda Hisoblab Ko'ring</h2>
+                    <p class="calc-subtitle">Gilamingiz o'lchamlarini kiriting va taxminiy narxni hoziroq bilib oling!</p>
+                </div>
+
+                <div class="calc-body">
+                    <!-- Form inputs -->
+                    <div class="calc-inputs">
+                        <div class="input-group">
+                            <label for="width">Gilam Eni (metrda):</label>
+                            <div class="input-wrapper">
+                                <span class="input-icon">
+                                    <svg viewBox="0 0 24 24"><path d="M19 15v-3h-2v3h-2v-3h-2v3H9v-3H7v3H5V9h14v6z"/></svg>
+                                </span>
+                                <input type="number" id="width" min="0" step="0.1" placeholder="Masalan: 3">
+                            </div>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="length">Gilam Bo'yi (metrda):</label>
+                            <div class="input-wrapper">
+                                <span class="input-icon">
+                                    <svg viewBox="0 0 24 24"><path d="M9 19V5h6v14H9z"/></svg>
+                                </span>
+                                <input type="number" id="length" min="0" step="0.1" placeholder="Masalan: 4">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Result Panel -->
+                    <div class="calc-result">
+                        <div>
+                            <span class="result-label">Umumiy Maydoni</span>
+                            <div class="result-value"><span id="area-val">0</span> m²</div>
+                        </div>
+                        <div class="result-separator"></div>
+                        <div>
+                            <span class="result-label">Jami Yuvish Narxi</span>
+                            <div class="result-price"><span id="total-price">0</span> UZS</div>
+                            <span class="result-notice">* Yetkazib berish xizmati shu narx ichida bepul!</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section (Mijozlar fikrlari) -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-title-box">
+                <span class="section-badge">Mijozlarimizdan Fikrlar</span>
+                <h2 class="section-title">Kafolat - Doimo Ishonchda</h2>
+            </div>
+
+            <div class="testimonials-grid">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card">
+                    <div class="rating">
+                        <!-- Star SVG Icons -->
+                        <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                    </div>
+                    <p class="testimonial-text">
+                        "Gilamlarni KAFOLAT ga topshirdik. Rostdan ham aytilgan vaqtda uydan olib ketib, juda toza qilib yuvib berishdi. Hidi ham judayam yoqimli ekan. Rahmat sizlarga!"
+                    </p>
+                    <div class="user-info">
+                        <div class="user-avatar bg-blue">O</div>
+                        <div>
+                            <h5 class="user-name">Olimjon Qosimov</h5>
+                            <span class="user-loc">Kattaqo'rg'on shahar</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card">
+                    <div class="rating">
+                        <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                    </div>
+                    <p class="testimonial-text">
+                        "Bolalarim borligi uchun gilamlarning tozaligi va shampunlarning xavfsizligi judayam muhim edi. Bu korxona ishimizni mukammal darajada bajardi. Juda mamnunmiz!"
+                    </p>
+                    <div class="user-info">
+                        <div class="user-avatar bg-teal">N</div>
+                        <div>
+                            <h5 class="user-name">Nilufar opa</h5>
+                            <span class="user-loc">Navoiy ko'chasi, 303-uy yaqini</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card">
+                    <div class="rating">
+                        <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                    </div>
+                    <p class="testimonial-text">
+                        "Biznes va do'konimiz uchun katta gilamlarni yuvishga topshirdik. Uzoq vaqtdan beri gilamlarimiz bunday oppoq bo'lib ketmagandi. Narxlari ham sifatiga mos ekan."
+                    </p>
+                    <div class="user-info">
+                        <div class="user-avatar bg-blue">F</div>
+                        <div>
+                            <h5 class="user-name">Fayzulloh aka</h5>
+                            <span class="user-loc">Tadbirkor</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Map Section (Bog'lanish va Xarita) -->
+    <section id="contact" class="contact-section">
+        <div class="container contact-grid">
+            <!-- Chap panel - Kontaktlar -->
+            <div class="contact-info">
+                <span class="section-badge">Sizni kutamiz</span>
+                <h2 class="contact-main-title">Biz bilan Bog'laning</h2>
+
+                <div class="contact-cards-stack">
+                    <!-- Address Card -->
+                    <div class="contact-card">
+                        <div class="contact-icon bg-blue">
+                            <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                        </div>
+                        <div class="contact-details">
+                            <h4 class="contact-label">Manzilimiz:</h4>
+                            <p class="contact-val">Samarqand viloyati, Kattaqo'rg'on shahar, Alisher Navoiy ko'chasi, 303-uy</p>
+                        </div>
+                    </div>
+
+                    <!-- Phone Card -->
+                    <div class="contact-card">
+                        <div class="contact-icon bg-teal">
+                            <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                        </div>
+                        <div class="contact-details">
+                            <h4 class="contact-label">Telefon Raqamimiz:</h4>
+                            <a href="tel:+998942356664" class="contact-phone-link">+998 (94) 235-66-64</a>
+                            <span class="contact-sub">Tugmani bosib to'g'ridan-to'g'ri qo'ng'iroq qilishingiz mumkin</span>
+                        </div>
+                    </div>
+
+                    <!-- Telegram Card -->
+                    <div class="contact-card">
+                        <div class="contact-icon bg-blue">
+                            <svg viewBox="0 0 24 24"><path d="M9.78 18.65l.28-4.28 7.68-7.01c.34-.31-.07-.48-.52-.17L7.64 12.03 3.5 10.7c-.9-.28-.92-.9.19-1.34l16.18-6.29c.75-.28 1.4.17 1.15 1.34l-2.75 13.11c-.2 1-.8 1.23-1.61.77l-4.22-3.15-2.03 1.98c-.22.23-.42.42-.85.42z"/></svg>
+                        </div>
+                        <div class="contact-details">
+                            <h4 class="contact-label">Telegramda Biz:</h4>
+                            <a href="https://t.me/Kafolat_Kattakorgan" target="_blank" class="contact-telegram-link">@Kafolat_Kattakorgan</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- O'ng panel - Xarita dizayni -->
+            <div class="contact-map">
+                <div class="map-container">
+                    <div class="map-grid-overlay"></div>
+                    <div class="map-marker-box">
+                        <div class="map-marker animate-bounce">
+                            <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                        </div>
+                        <h4 class="map-title">KAFOLAT Bosh Ofisi</h4>
+                        <p class="map-desc">Biz Samarqand viloyati, Kattaqo'rg'on shahar, Alisher Navoiy ko'chasi, 303-uy manzilida eng so'nggi zamonaviy uskunalar bilan faoliyat yuritamiz.</p>
+                        <a href="https://t.me/Kafolat_Kattakorgan" target="_blank" class="btn btn-primary map-btn">
+                            <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 16h-2v-2h2v2zm1.07-7.75l-.9.92C12.45 11.9 12 12.5 12 14h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H7c0-2.76 2.24-5 5-5s5 2.24 5 5c0 1.04-.42 1.99-1.07 2.75z"/></svg>
+                            <span>Biz bilan bog'lanish</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-col font-col">
+                <div class="footer-logo">
+                    <div class="footer-logo-icon">
+                        <svg viewBox="0 0 24 24"><path d="M19.36 2.72L20.78 4.14L15.06 9.86L13.64 8.44L19.36 2.72M5.5 8H8.5V11H5.5V8M15.5 14H18.5V17H15.5V14M5.5 14H8.5V17H5.5V14M10.5 8H13.5V11H10.5V8M10.5 14H13.5V17H10.5V14M5.5 20H18.5V21H5.5V20Z"/></svg>
+                    </div>
+                    <span class="footer-logo-title">KAFOLAT</span>
+                </div>
+                <p class="footer-desc">Uyingizdagi gilamlarning har doim toza va xavfsiz bo'lishini ta'minlovchi professional jamoa.</p>
+            </div>
+
+            <div class="footer-col">
+                <h4 class="footer-title">Tezkor Havolalar</h4>
+                <ul class="footer-links">
+                    <li><a href="#services">Xizmatlarimiz</a></li>
+                    <li><a href="#process">Yuvish jarayoni</a></li>
+                    <li><a href="#calculator">Narx hisoblash</a></li>
+                    <li><a href="#contact">Aloqa manzili</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4 class="footer-title">Bog'lanish</h4>
+                <p class="footer-desc">Doimiy aloqa telefonimiz:</p>
+                <a href="tel:+998942356664" class="footer-phone">+998 (94) 235-66-64</a>
+            </div>
+        </div>
+
+        <div class="container footer-bottom">
+            <span>&copy; 2026 KAFOLAT. Barcha huquqlar himoyalangan.</span>
+            <span>Ushbu veb-sayt professional darajada ishlab chiqilgan.</span>
+        </div>
+    </footer>
+
+    <!-- Glowing Sticky Telegram Action Button -->
+    <a href="https://t.me/Kafolat_Kattakorgan" target="_blank" class="sticky-telegram-btn" aria-label="Telegram orqali bog'lanish">
+        <svg viewBox="0 0 24 24"><path d="M9.78 18.65l.28-4.28 7.68-7.01c.34-.31-.07-.48-.52-.17L7.64 12.03 3.5 10.7c-.9-.28-.92-.9.19-1.34l16.18-6.29c.75-.28 1.4.17 1.15 1.34l-2.75 13.11c-.2 1-.8 1.23-1.61.77l-4.22-3.15-2.03 1.98c-.22.23-.42.42-.85.42z"/></svg>
+    </a>
+
+    <!-- JavaScript block -->
+    <script>
+        // 1. HAR BIR KVADRAT METR (m²) UCHUN GILAM YUVISH BAZAVIY NARXI
+        const PRICE_PER_SQM = 12000;
+
+        // Kalkulyator elementlari
+        const widthInput = document.getElementById('width');
+        const lengthInput = document.getElementById('length');
+        const areaVal = document.getElementById('area-val');
+        const totalPrice = document.getElementById('total-price');
+
+        // Narxlarni real vaqt rejimida hisoblash
+        function calculatePrice() {
+            const width = parseFloat(widthInput.value) || 0;
+            const length = parseFloat(lengthInput.value) || 0;
+            
+            // Maydonni hisoblash
+            const area = width * length;
+            // Umumiy narx
+            const price = area * PRICE_PER_SQM;
+
+            // Natijalarni kiritish
+            areaVal.textContent = area.toFixed(1); // Nuqtadan keyin faqat bitta kasr qismi
+            totalPrice.textContent = price.toLocaleString('uz-UZ'); // Raqamlarni chiroyli ajratish
+        }
+
+        // Input o'zgarganda hisoblasin
+        if (widthInput && lengthInput) {
+            widthInput.addEventListener('input', calculatePrice);
+            lengthInput.addEventListener('input', calculatePrice);
+        }
+
+        // 2. MOBIL QURILMALAR UCHUN MENU TOGGLE
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        if (mobileMenuBtn && mobileMenu) {
+            mobileMenuBtn.addEventListener('click', () => {
+                // Menyu holatini almashtirish
+                if (mobileMenu.style.display === 'block') {
+                    mobileMenu.style.display = 'none';
+                } else {
+                    mobileMenu.style.display = 'block';
+                }
+            });
+
+            // Menyu ichidagi linklar bosilganda menyuni avtomatik yopish
+            const mobileLinks = mobileMenu.querySelectorAll('a');
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.style.display = 'none';
+                });
+            });
+        }
+    </script>
+</body>
+</html>
